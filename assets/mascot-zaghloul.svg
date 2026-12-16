@@ -1,1 +1,12 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Zaghloul mascot">
+  <defs><linearGradient id="fx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs>
+  <ellipse cx="100" cy="182" rx="52" ry="10" fill="#0f2440" opacity=".12"/>
+  <path d="M40 74l18-34 20 26h44l20-26 18 34c14 26 6 58-14 76-14 13-33 20-46 20s-32-7-46-20c-20-18-28-50-14-76z" fill="url(#fx)"/>
+  <path d="M52 92c0-18 21-30 48-30s48 12 48 30-21 30-48 30-48-12-48-30z" fill="#ffffff" opacity=".16"/>
+  <circle cx="82" cy="86" r="14" fill="#fff"/><circle cx="118" cy="86" r="14" fill="#fff"/>
+  <circle cx="84" cy="88" r="6.4" fill="#0f2440"/><circle cx="120" cy="88" r="6.4" fill="#0f2440"/>
+  <path d="M100 98l-8 11h16z" fill="#ffd93d"/>
+  <path d="M84 118c6 7 26 7 32 0" stroke="#0f2440" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M64 40c6-12 20-16 32-12-6 12-18 18-32 12z" fill="#c4b5fd"/>
+  <path d="M136 40c-6-12-20-16-32-12 6 12 18 18 32 12z" fill="#c4b5fd"/>
+</svg>
